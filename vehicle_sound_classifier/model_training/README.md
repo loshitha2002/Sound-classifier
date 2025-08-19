@@ -4,15 +4,17 @@ This folder contains Python scripts for training and evaluating the ML model.
 
 ## Files
 
-- `train_model.py`: Trains a Random Forest classifier using extracted features.
-- `evaluate_model.py`: Prints confusion matrix and classification report.
-- `sound_classifier.pkl`: Saved trained model.
-- `scaler.pkl`: Saved feature scaler.
 
 ## Usage
 
 1. Ensure `features.csv` is available from feature extraction.
 2. Run `python train_model.py` to train and save the model.
 3. Run `python evaluate_model.py` for evaluation metrics.# Model Training Instructions
+# Model Training Instructions
 
-Instructions for training and evaluating the ML/DL model.
+## How to Train and Evaluate the Model
+
+1. Use `features.csv` from the feature extraction step.
+2. Run `train_model.py` to train your classifier (SVM, Random Forest, Neural Network, etc.).
+3. Save the trained model as `sound_classifier.pkl` and scaler as `scaler.pkl`.
+4. Run `evaluate_model.py` to assess model performance (confusion matrix, accuracy, etc.).

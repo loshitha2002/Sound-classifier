@@ -4,12 +4,13 @@ This folder contains scripts for converting trained models to formats suitable f
 
 ## Files
 
-- `convert_model.py`: Outputs scaler parameters and classifier information for manual deployment.
-- `tflite_model.h`: (If using Edge Impulse or TensorFlow Lite Micro, place exported model here).
 
 ## Usage
 
-- Use conversion scripts to prepare model for ESP32.
-- For neural network models, follow Edge Impulse or TensorFlow Lite Micro instructions.# Deployment Instructions
+# Deployment Instructions
 
-Instructions for deploying the model to ESP32.
+## How to Deploy the Model to ESP32
+
+1. Use `convert_model.py` to convert your trained model to C header or TFLite Micro format.
+2. Save the converted model as `tflite_model.h` or `esp32/model.h`.
+3. Integrate the converted model into the ESP32 firmware for real-time inference.
